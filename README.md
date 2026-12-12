@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-<!--
+<!--<p align="center">
+  <img src="./Azure%20DevOps%20Engineer%20LinkedIn%20Banner.png" width="100%">
+</p>
 **Bhoopendrasinghrajoopt/Bhoopendrasinghrajoopt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
